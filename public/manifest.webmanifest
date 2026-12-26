@@ -1,0 +1,10 @@
+{
+  "name": "Back Row",
+  "short_name": "Back Row",
+  "description": "Hear what each seat in a classroom hears, and find the cheapest way to fix it.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1f4f1",
+  "theme_color": "#f1f4f1",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
