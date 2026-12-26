@@ -1,0 +1,76 @@
+/*
+ * The page is painted like a classroom wall: pale above, gloss green below,
+ * with a line at desk height. Text is fountain-pen blue. The one warm colour
+ * belongs to the listener.
+ */
+:root {
+  --ink-rgb: 22 34 92;
+  --bg-canvas: #f1f4f1;
+  --bg-surface: #b5cfc4;
+  --bg-surface-deep: #a4c2b5;
+  --bg-floor: #dbe8e0;
+  --bg-elevated: #fbfcfb;
+  --bg-sunken: #e6ece8;
+  --text-primary: #16225c;
+  --text-secondary: #465079;
+  --text-on-ink: #f6f8f5;
+  --border-subtle: rgb(22 34 92 / 0.16);
+  --border-strong: rgb(22 34 92 / 0.5);
+  --accent-primary: #c93a12;
+  --accent-hover: #ad2f0c;
+  --text-on-accent: #ffffff;
+  --status-good: #17623f;
+  --status-warn: #7c4a00;
+  --status-bad: #a5211a;
+  --seat-low: #c9dad3;
+  --focus: #c93a12;
+
+  --shadow-1: 0 1px 0 rgb(22 34 92 / 0.08);
+  --shadow-2: 0 10px 30px -12px rgb(22 34 92 / 0.35), 0 1px 0 rgb(22 34 92 / 0.08);
+
+  --font-display: 'Besley Variable', 'Rockwell', 'Georgia', serif;
+  --font-text: 'Libre Franklin Variable', 'Franklin Gothic Medium', 'Helvetica Neue', Arial, sans-serif;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+
+  --r1: 3px;
+  --r2: 6px;
+
+  --t-fast: 120ms;
+  --t-base: 180ms;
+  --t-slow: 220ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --ink-rgb: 230 238 230;
+  --bg-canvas: #17203f;
+  --bg-surface: #1d4442;
+  --bg-surface-deep: #17393a;
+  --bg-floor: #28524e;
+  --bg-elevated: #1b2649;
+  --bg-sunken: #131a35;
+  --text-primary: #e9f0e9;
+  --text-secondary: #b4c0cf;
+  --text-on-ink: #17203f;
+  --border-subtle: rgb(230 238 230 / 0.17);
+  --border-strong: rgb(230 238 230 / 0.5);
+  --accent-primary: #ff8a5c;
+  --accent-hover: #ffa27c;
+  --text-on-accent: #2a0f04;
+  --status-good: #8bd6ac;
+  --status-warn: #f0c274;
+  --status-bad: #ffa197;
+  --seat-low: #37605b;
+  --focus: #ff8a5c;
+  --shadow-1: 0 1px 0 rgb(0 0 0 / 0.3);
+  --shadow-2: 0 14px 34px -12px rgb(0 0 0 / 0.6), 0 1px 0 rgb(0 0 0 / 0.3);
+  color-scheme: dark;
+}

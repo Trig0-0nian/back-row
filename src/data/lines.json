@@ -1,0 +1,641 @@
+[
+ {
+  "id": "essay",
+  "text": "Your essay is due on Thursday, not Friday, and you need three sources.",
+  "file": "essay.wav",
+  "duration": 4.011,
+  "words": [
+   {
+    "t": "Your",
+    "s": 0,
+    "e": 0.18
+   },
+   {
+    "t": "essay",
+    "s": 0.18,
+    "e": 0.58
+   },
+   {
+    "t": "is",
+    "s": 0.58,
+    "e": 0.73
+   },
+   {
+    "t": "due",
+    "s": 0.73,
+    "e": 0.94
+   },
+   {
+    "t": "on",
+    "s": 0.94,
+    "e": 1.05
+   },
+   {
+    "t": "Thursday,",
+    "s": 1.05,
+    "e": 1.62
+   },
+   {
+    "t": "not",
+    "s": 1.62,
+    "e": 1.83
+   },
+   {
+    "t": "Friday,",
+    "s": 1.83,
+    "e": 2.39
+   },
+   {
+    "t": "and",
+    "s": 2.59,
+    "e": 2.71
+   },
+   {
+    "t": "you",
+    "s": 2.71,
+    "e": 2.81
+   },
+   {
+    "t": "need",
+    "s": 2.81,
+    "e": 3.03
+   },
+   {
+    "t": "three",
+    "s": 3.03,
+    "e": 3.27
+   },
+   {
+    "t": "sources.",
+    "s": 3.27,
+    "e": 4.01
+   }
+  ],
+  "lang": "en",
+  "envelope": [
+   "]XYXI91..-.../14:BEGCF;79675557;CLSTXUXYXPB7432210/////26:>A>:40--.015:AMQVXWWUSP>1.-,,,,-..//./...-+++,.5EHLTSUO@2000////./..././/135;ESUVXYXM;11322212222233321010/..--+,-.039@KSTWRPQSX[WYZVXQ;322100/...-.....-,-/6DME70022222333211125>LVWWWXYYXYYYXXXXXXXXXYXYYRD4/.*(()-2/,,++++++*))))*+,+++++**++,06>GMPXYXXXTUTRG;53100....029CMQT[VVTUL610/0//00000/15;DKSXVWUVXK623333333445589=EQ\\YYXY\\Z[YX]\\YXXXY^dd",
+   "ddd\\I7//,***+,.48=CIEB:63/.-/26;CISU[^_ZRM>/001111000/./1449552.,/258<DIPX\\bdVRSSA0-,,,++,./11122212///13<CHOUXQK?0012110102111211348>FNTW`bdbG83567586868788787867554211/011556:IJUUKGMUV[[Z_WWR7111111000/0010000/.4:JNC815557777877778;BHQS^ddddbdadddddddddddddd`UB42/+((+120-,+***+-))(()()*****++,-.08=CNQLOZ__^MIMQJ>7310//10046CHLSW\\_^VTL4////000013449>FJQS\\]^ZYRM6555576868688;>DMRX]`c`b`]^\\^bdddddddd",
+   "dddbYG;7/*(****(*548653/..027>@DFLRZY[[VMIE.-,****+,.0001316010003:=BHT]bddddUOORM9420/.../21.,.10/4667:>FLNV[[MCG0--,+,,-.---.---.1;CNQS\\ddddD90-///00213354456:89<;<:8875222263AERVUINRVQYWXRPN:/-,-/011322220.-..0:FOU@A/,-0/1/114357:@ITRYaddddcbdcdddddddddddddc[R532238<EEB96432115543321.//000123348AJNWXLTYca^FCBOQH;532235669>IJLRUY[[ULI=/00111111238>GFFJOV[[WNKN60.//22334479=BMTVZ\\[a[]YUWPUQ[ddddddd",
+   "dddda[JGE@930-+()..5//-+,-148<<@FFJNORRPJJK820/01347:=@BDGELFEBAEILQPRY]dddddMLJMNLFEFDDA=<97420/02::=AJPSLNUXUHDH521//./..../0248?DMNKLNUaddd@B:63234577:<AEHMPQROOMLJGGD942/,3-=>QUXBGFJIKJHEEG=0.-,+,,,--.00248;=AFV]]?KA=8546679;>CJQSXWZ`dddddcadacdddddddddddd\\WR9;<AADFFILJHFDDDEBCAA@@BA??@ABBBCFIHPSad^KUZ_^YGFKJHG?97<AEILMPVROLNQQRRNIAB85689;<:;=@BA@@>FKQSSPNNNI@CACBEFHKKPQUXZVUTTTUTUTRTTVV\\ddddddd",
+   "dddd^VG>:8645441000>,.)(.28:89:=CEHJMNNLFFE9744447798996695C6879?FGLKMOV`ddddFG>99<9886:9<A@BB>:88:?>@CJNRLPUUQCBF9531101211122337>=HJIGKP[ddc><:4676769;<<@A@CHDGJQRNIIGF77878@:HLY^^DDBDDGFEBBFC62010000/////569;==EU^]>D=;79796:;;>AEFHIMQ[ddddb]]\\]]aacdbdddddddRLN76=CJLPF=99<87:;<=EE@@BA:877:;9=;9:?L\\dd\\JMV[ZTB>=@AC?842668:@DGD@BDJLLKGC<@;;?DHKKKLKOMIC@;CHMOMKFCBC>;==>?CBDEJIOQRRPPPQRQQQOOLLNVddddddd",
+   "dd`TFC;646878730.12A)4,+.454337695678;;:88=836434434122/.3.;0216<A@<;66=JUadd77(),111337<@DDB?;:<;<A=>AHHMAGLJD;:>5421334555677569>??=964;ET_V059468:97<9:9;;:<???DLOKFFDB:<=:8>5AIW]`G>:9<===;>BKLGC@?=:;<:;::766678BPQR2789688879:99;?>ABFIQ^cba]ZZZ[[`bcdcdddddd`QNH365=FII4-*044379;;BB==>>2./.11143249HU_bN<FKNPI<87?CIJE@;8446:>@:3235667304<9;<=?A?ABDFGEE<32367864:?@B;;=?>B@ECFGLFA=;;:=<;:99;=>LTadddddd",
+   "ddd`UNGC=;:9;<<=?BBO;D;9:;:88;=<7.*(*+**/7?=;::=<:<;<=;<<B>H?@<>>A<85.-4EN^`dG;004:>????@AEEHIGFDBBFGJIKPNDHMFC>?D<;;<<<<;?=<<=>>>AC=82**.5HVZ7<C@@BBBCACCBCBFCFDEISVUTPOOA<<@AHFQV\\\\`G;6775777:BIE?@?@>A@CAA>>?==>>BHVXV6=DDBB@CB?DAB@@BBHNU[bdddddcdddddddddddddcc[WNB@@EINNA658=AACCDHOONJLHA?>@@DCCEEHHS\\bcWDHJNLF;;@EJNPNHGIFHIKIG?72.++,-,18BC?ADGGKHGHHIJJD92/...-1:CGGDFFFHHIIHIJID<71/.0001249?EOZcdddddd"
+  ]
+ },
+ {
+  "id": "alarm",
+  "text": "If the alarm rings, leave by the side door and meet at the far fence.",
+  "file": "alarm.wav",
+  "duration": 4.784,
+  "words": [
+   {
+    "t": "If",
+    "s": 0,
+    "e": 0.21
+   },
+   {
+    "t": "the",
+    "s": 0.21,
+    "e": 0.37
+   },
+   {
+    "t": "alarm",
+    "s": 0.37,
+    "e": 0.85
+   },
+   {
+    "t": "rings,",
+    "s": 0.85,
+    "e": 1.38
+   },
+   {
+    "t": "leave",
+    "s": 1.8,
+    "e": 2.17
+   },
+   {
+    "t": "by",
+    "s": 2.17,
+    "e": 2.34
+   },
+   {
+    "t": "the",
+    "s": 2.34,
+    "e": 2.43
+   },
+   {
+    "t": "side",
+    "s": 2.43,
+    "e": 2.9
+   },
+   {
+    "t": "door",
+    "s": 2.9,
+    "e": 3.25
+   },
+   {
+    "t": "and",
+    "s": 3.25,
+    "e": 3.38
+   },
+   {
+    "t": "meet",
+    "s": 3.38,
+    "e": 3.62
+   },
+   {
+    "t": "at",
+    "s": 3.62,
+    "e": 3.7
+   },
+   {
+    "t": "the",
+    "s": 3.7,
+    "e": 3.77
+   },
+   {
+    "t": "far",
+    "s": 3.77,
+    "e": 4.07
+   },
+   {
+    "t": "fence.",
+    "s": 4.07,
+    "e": 4.78
+   }
+  ],
+  "lang": "en",
+  "envelope": [
+   "bab_bdbW87,+)*/26?IJGORUZOL4/----..-,,-..//00/10//.--..--,,,,+,,--.---,,,+*+++,+,,,,--,,++,+,+++*++*)((**,-138;:B@>A>HA@CIJGLORUc][[Z[\\UZX^\\\\\\_^`[^]^`c_[]aa[[]`X]a\\\\\\_[_]]aVXWZZY_YWG5330/---.-+**))))***++*+++**+-012489>AB?@<0./0//.././23453/,,-17AMQRUS\\ZVWK1./0323121200/..-,,-,,--./1123467::<<4,+,,-.001222210//./////002100/.-,,,******++++++,-,,,+++++-/00//44:B8../28AKPQVJF515=DMPQWUZ^YWH40222111100//0/./3;CHNPVUUXXYXXXRE/,-----,-029<ADCIJPNVTP]`[\\TW[YXVYZZ^\\ZXW[X_dccbd^caddd",
+   "ddd`^[WR/,(().<FKOOOLV\\]WKF4.+.0/.+*+).//0310/../--020110000/0/.///./00/12//00001357888521/....,++++,/397;:?>F?=AHGBBOKFCHIJOMX^Z\\Z[b[ZX[`bdddddd`__b^a^a]]]_]XZW_WYYVVY[XY_`^d_dddbWH;444454793))*-.0.//.-.--...--/69=@GJNPSNJ;/01454444339;=?=624:BNPRRXXWXWWPJ1135797765445444333321:::>CDEFEGJLNOJ91-..-,++++*+,.01005499=;:;7778;9;:=;6564555546543102023144122019<>AA647?LOTY^ZI@8@IPPWX[Y\\XXYSH35777899:9>;?9?<?AIKOUUUXVYZXZXUQD/1/-//0389:;?DLRNQMNSWT[bWMRXTWTT[X\\Y\\`ZYWY_adddddddddd",
+   "ddddddd]0-++-1>JMLJKNXdd]PF>;;=@><82,(,-,-:76555421-.-/00/0//2/0332345355>@EDEDFEFDD@?:976886466347958@>HGJOLNRQVWWRT^ZWZ[\\]PSWZVWVUVURRWddddddddcdddddddbdcb``^^a^^^\\_^^_^adcddddddd[HFDA@??@E:24<:<>===?=>>>=>=;89?EGPV^cdd`\\C,,/54532203:EHLE935<HNPPNQRTTTRPL2/15;<:;;;89;;8:776898@IPSTUV\\W]_ddcU;733211.////01224124164;7:98<;=<=>AHIHFFFFIHJIIFED@;=9;>=BBAEDA@GNRDD747DPV^dddF@6<MTXVVTUUVXVTN0/2567668677;698;BPSUUPQQSUSSUXXRM/-.11656:<BBMORZ[dbdddcddRPSUQSRNRTSSUWUVY^dddddddddddd",
+   "ddddddd^EEAB>?DEAACCHScYTC@FKNNOPLJH?;4235BECFGFFB=.*))*,*,**+(*+-),+,-/3<CCFFIJIKJJKHE@<9225;=>=?=@=AGCKJPSTSUVWWW\\Y_^^```]HLMLGHFECB?DGZUd`a_^^[\\]^]^]\\^[[[ZXWWVXUWTSUTTUXWVd\\dddda_VRNKKJIHH/=CJJMPPPOPOQQQQPQNKHEEEJOadddc\\82-+../0157=GJKEGD@AEEEEDDGHIHIGGD842112312200232558:AGJQ[[]a`_cbbcddd\\9A@=9;;<<<==?A@<><9;4;795897;<>?@AEKNNOOOQNPONPQPMD@NMNONQSSTTRSU]U?GFACE[ddddU?=@BLMIHFGGJHILKJ61222321301/5/458>FGHEFHJIJILJLLKG843224559:>?HNPT\\^acdccddFKMOJGEGGHGFGIHKGSd]dddddddddd",
+   "Uc`addda56/.-8;85356;IYRH:6<8886886555.028CCKJLHHF@;;8:97775774642.-,-/26?CAGHJJILKLKJKHD=0-..20//../.2267;<CFJKOKOOMSRRURWWGKFB<=98767=CUQcZ]YXYXXYYXYYYZXUWUUSTSTOSPPQQSRWVS_Wb_abacXUUOOKGBC+53213487688899::754:=>;@GZ`ddd_574./,,,.238ADG>A>87=<87688779998>86522475654000.0102146@OTXZYW\\Z[[_ddS(6::=@AACFECEFEHFHGCBG>B=AA8976797:AEDEDBFDHIHIFJH:576:9=<;<=;78DSQ58768>UadddJ96<@GA==;;=???B@D>::<;=<:;8749497;?@:;98<===?>>??@>241/.-1/789<?IJMVSXZZZ\\ac;CFB=;::643476;=EPaZdddddddddd",
+   "bdd`dddd;9464B?97687=IZUMB@C@?>=?@==9<9:9>GCFEFCB@989;<<;::9;<:==<<@?AAEHFFFKJKLPNOQPRSRNLHGA<=8756655::@CFHPQUVYTXXY\\Z[_\\abUUE943/00/5@K]Wd\\ddddddddddddddddddbaa```__^`^^`XVcSd_adaaTUSNKFE@E8D<;;=<?=<==;>>>><<?DCC<DL[ddddd<>:9;:;;;=<DMSKHGD>?B5-)()+,-,.++:B>>>@BCDAEA@?@@><?=<;=KX`dddddddddddY4ACABGHIJMJIKMJMMOQPPOOSKQLKNKFBB?BMOOMPPSPTUWXVVVKA>;><A?=>?>=@P\\]@FB@CM]ddddNC<DKMEAA@?AA@CDCHFDDFEGFDCCEBKDKNQRF@@>=?@@BA@@ACBB;<9:98<;?DGLMRWZ^[a`a]^dd;>:2/.,-.,./117:FUd[dddddddddd",
+   "bdc[dbddB<888?81//0/0=ND@:;C@:=:;;<968::<CHE@CBCADDBA@DCEDGCGDACE@?@@>>DHLLIONOKLMNOLOMGCB>?<?:;==<;<<8;BADFIMRUZZ]]\\_`_`^^]TXMB;74435;ENaVdXdddddddddddddddddddddcccccab`^aXT_Lb[]_ZZNPKHEB?;C7=649;9>@?@?@>>@A?>@B<;4:BT`dddd<D>?<?<:@>=DKLBDA?<@>1+(()++0///1:EBBBFGFKJGDFCABC@>=?=ANZbdddddddddddX59:7:=CDDDJJKMOKJOHHIJJJHLJGFEIDEAEVSOKRTTOQRRWUSSIE>>C?CFCCEBDFO_]@I?9?IWbdddH<7HIG>:9767859<=HQOMOKLLMIIFHHFKINNB;87767687678:;>GB;<?:9?BCEIJPVY``cbc``ddJK?50.././2236?EP[dYdddddddddd"
+  ]
+ },
+ {
+  "id": "leaf",
+  "text": "A leaf takes in light, water and carbon dioxide, and gives back oxygen.",
+  "file": "leaf.wav",
+  "duration": 5.099,
+  "words": [
+   {
+    "t": "A",
+    "s": 0,
+    "e": 0.08
+   },
+   {
+    "t": "leaf",
+    "s": 0.08,
+    "e": 0.41
+   },
+   {
+    "t": "takes",
+    "s": 0.41,
+    "e": 0.7
+   },
+   {
+    "t": "in",
+    "s": 0.7,
+    "e": 0.82
+   },
+   {
+    "t": "light,",
+    "s": 0.82,
+    "e": 1.34
+   },
+   {
+    "t": "water",
+    "s": 1.59,
+    "e": 2.07
+   },
+   {
+    "t": "and",
+    "s": 2.07,
+    "e": 2.2
+   },
+   {
+    "t": "carbon",
+    "s": 2.2,
+    "e": 2.6
+   },
+   {
+    "t": "dioxide,",
+    "s": 2.6,
+    "e": 3.48
+   },
+   {
+    "t": "and",
+    "s": 3.75,
+    "e": 3.91
+   },
+   {
+    "t": "gives",
+    "s": 3.91,
+    "e": 4.15
+   },
+   {
+    "t": "back",
+    "s": 4.15,
+    "e": 4.42
+   },
+   {
+    "t": "oxygen.",
+    "s": 4.42,
+    "e": 5.1
+   }
+  ],
+  "lang": "en",
+  "envelope": [
+   "[VXUI0/10223223221014<?JFFJGEFFIPGKJRKOK;ARTN?@MM:///00005BMNJGLPSSUQM7-,++++)(***,,,-....-.//0//000///.//.0/1148B<EMRTWVSJGMVSSWTYVXVUVWVVUWVXVUVVWVVWVWVWVVXUUQG4..-.--...//.///////0001554577989;<=@EHFGIA;:A??;.,*((*)+-8EKHAAADCIJNPR810000////0225730.-,+)))***-4<2,,..//......///026764232346:=B?<>GIORUICHPPUVVZSN6/12332235346445545433322138<>BCITTSRTUUUTUUTTTTVTVTXUVTVTXSUOUXUP@.,*))))))*.7H?83:ABAA=:9;969@GNMCCPWVRJ0--..0011110//3AGKRUJA@?@<7221111115HIPPHIJUTRTP7-.013AAEHNPR@589=BA=?A>>=7FD77BHLUVUUVY\\d",
+   "ddddN3/.-..//0000//1/,+*+++----,-2CKRR[VNV`dUMUYT@.-/0017>KTQOR[__a^YY<0221242133354465676777775431111224457587:6I<FSUY]c`KY[]^\\a``_ddddddddddddddddddddddddddddZE646553002343333321100000:710101111211122357?>C?@741/./1146DSTQMPRSSVTYTU;444443322379<<7/--.-+,---/3=A70246677676576677:977798543333334;TLQ[`MQX_^ddda_W969=;=<<=<==:A;;;=A<::<887>BCDONV]`ada__c`]\\`_a^a^ca_`dbcbddddddd\\L3-+*((()*.5=HF5*)*+-/344634:DKTXIQabbaU5/1336567765449LNPV\\LCF@CA987655445;LPUTOV]_c^[[;158<:@FMNZ^XL8?G?DH@@AB>B9GB;BHS[^]`ddddd",
+   "dddcC2/.----..01125;9259;966532117ELNRTMOZddSCKLKE5/.--/7EJSJFIQVXY[SOC1123487::99:9998896697788755555555558699;5D9?ORZ]dcCMRSPQWRU]dddddddddddddddddddddddddddd_VD==<84/---.012222110/001AC6110000000011101348<9864588:9:<@NRUVDEHKLLNPPRC6321110/.2ADGJC0,-/5454346<G@:01354564533533326546677776778::@LSZ^ddDFLRSWYZXUQ84398;;>?>?B>E???=D=;<<768CKTBDOT]bdd`_[][YYYYZ]][]`^___adddddddb[O3/./011148AGM@=3/+)(-:<FFFAIUTYRHS`dd`V1,/246678::;<@IQ[^ddIBH;==85889::<@MS\\_YCMSVXURTC24<@GKSMOVSRM98=;=DAGAGFJANMFUURZ[^dddddd",
+   "ddda:,)-.0358:=>==CF==<?@DDCDCCDGIFGLMMLK`ddQCLIGE<9:<>BHVabGEJMOQPPNLG<9978<ADEBA@@?@>>@=63//110013313457<BBDELJVKX`dddddELPPLMNOPW^bddddddddddddddddddddddddddd_MKHHE?82/-**+*(**))))+,0=>:4433433434453435:8:78439??AAABKPV]S6?@79:8;;<7,++,././05EOTW@9457?@ABBCFLNAC42.--/0.1147888483/,-,-...-.-039?EXbd^?DHKNOSUQNM:4.0.123665;5<7989>;<@BABENW]DMNMYad_`Y\\XWYWXYW\\Y][[][\\]Y_[cdddd^XO646;<>?BAGMVK<E>;9545@EKKFGLQPPOL]dddbT5+*)+-.-/2348=DO]ddd=:G130-(./1256<DP_aR>HOPOOLNKADHOV^cJMTQNNC?<::C=D>FHRKSOLURSSX\\addddd",
+   "ddd`5,0648>?AGHJJIIG6343210233387935<;<:5HY_H;6678665349=PY[221;@DEDB=?73438<???=>?BDCEFJGC;310/,000//2235488;==5K5AT`ddd_>D==<??CGR[^cddddddddddddddddddddddddddd[QPOOQLGC?;8741300-+/.13?5822/-..-....,,--+-+..0.+4?CFF?9JMOXP-6:147488980.-+.,-./5LW[^;4.37?BBCEGIOP9>5322..012112332/3/.-,,++-/./,.23<=Q^]Y.46;ADFHFDD>:01.1.0221809352372586878EY]:<EGQ\\a]RNMKMIJJLJMKNOQQPPROUV[cdddPGJ+.0:ABDFAMRXI/>63--*.:@FC?@DFHGEHT`cdcW4...0+-++--,/17=Uac_11@11/*(-010308>HUZE38=ADDB?C9=?RZ_]>=96389:640769<CBSBMJJIJGKNS]adddd",
+   "ddd`8039;?BCGGIIHHEK==:3..,-///24967::861ESZ=((/58444247=MZ\\::0/69;764;=>@BEHEABCDFEHHEGKHE@<8;88435556566688;;=4I5CT_badY-*++158BJY^adddddddddddddddddddddddddddd_\\[ZXRJD><<<::9:9875579;B8<:<;:<=@BCDFEFEC=<889:606CHHJF=NQP\\O9?=762688=A?A@BCGCEGLY__^@=898BIIHIKPSR*0789;<:<9:77877628566458;<:<=;98<AG[c\\[<7-/3569;9;A?<::?==<<?@>A=@><>:;=<<;>LY]9AHMVab_WSROOONNPOQQSTTWVUXV[[]bbacRMH,.0>EFHJAOSXC)201///3@FE?8--130-0>O`dbW86857798879869=DVb]`78A==952:?><=<?DN``N=1023323<<>9LW]W60+)(27<;63;8:=EGXGROPPQPSU[`cdddd",
+   "ddddH@>>>?AEHKLMMKIM?>::9=>=??@?@D=9<8878IWbG-.5?EC@A@?BGUddC=.,*++(*.8@A?>@FSUUVSSSSTTRUTLJFDHGGECCBA??@BACEJHKFSHSbddcd]2.017;?ITbddddddddddddddddddddddddddddddbba_^ZVQKKKJJIHHGEB@>==BLDHAA??@ADDBDFFEEGFGEJGGG?CRUWYUMXXV`R;@B@@@ABDHKJHFGIFEGJRadddIMA@ANWUTWRY[S05D@BFIHHGFAECCCCDEEDFJIKLMLMMLLLILM\\dZ^A;,)))***+5BFDGGLLMNNOPLPMNKJLMJKJHFFQcdHMY^dddddda^\\]\\\\]^`abccddddddddddddb[Q>==EPQQTHV\\`L6::669=ANOGB;1+))),4ESbdd[@BA?ACFGHHJGFHHJYd`\\<AMOQTKHMMLNNNMLS`dR@/+,,-04>CGFWcddE7226@LOQNPRPPNWYdZcbacd`cdddddddd"
+  ]
+ },
+ {
+  "id": "divide",
+  "text": "Divide both sides by sixteen, not sixty, then check the sign.",
+  "file": "divide.wav",
+  "duration": 4.864,
+  "words": [
+   {
+    "t": "Divide",
+    "s": 0,
+    "e": 0.47
+   },
+   {
+    "t": "both",
+    "s": 0.47,
+    "e": 0.77
+   },
+   {
+    "t": "sides",
+    "s": 0.77,
+    "e": 1.27
+   },
+   {
+    "t": "by",
+    "s": 1.27,
+    "e": 1.47
+   },
+   {
+    "t": "sixteen,",
+    "s": 1.47,
+    "e": 2.2
+   },
+   {
+    "t": "not",
+    "s": 2.32,
+    "e": 2.53
+   },
+   {
+    "t": "sixty,",
+    "s": 2.53,
+    "e": 3.21
+   },
+   {
+    "t": "then",
+    "s": 3.53,
+    "e": 3.78
+   },
+   {
+    "t": "check",
+    "s": 3.78,
+    "e": 4.06
+   },
+   {
+    "t": "the",
+    "s": 4.06,
+    "e": 4.16
+   },
+   {
+    "t": "sign.",
+    "s": 4.16,
+    "e": 4.86
+   }
+  ],
+  "lang": "en",
+  "envelope": [
+   "b_W60+*))()******+,-/1445656676655444311/..---,-.012486/../00100100/..-.04:?@?BDIJPTVVSUM7/.//01000000000////..---..-./0243302579<?@;1///000/0/..--,,,.16<BIMLRXYTS8/./01137>FNXUSSSS\\_Z^adXP7-++++,,++,-,----..././/0249AIMYY\\^``````_``L2+*)*+-.02234467<DGNQSRUTSSW[ZXWPF3./022247>GNUTTTPSXX^ZXc_``W:/,+--//0001221012359=GTYZY]``__````````````````````````_^Q80.*))*+++,,,,,--.---./25<@DJLOMKJK2,-/122247<CPV[Z`^`b_F2-+*+,04:@EGINQUUTPH4++,,-----...//00122234223354458754:87<:<@=CDGLPYX[_ddd",
+   "YSL;=82,)((+-/0111/-./1223323332211011///.437:==9<@?@F=/2032322202/1025;>CJMMQPTWW[[Z[UQP2.115575866878776564542315;:=?A??>=9@CGIPON=16789:9987754468<BEONXVWZVZWRO4,+.038>BLVRUTYYYa_^bdc]TQ6//-0/121242553331123369>DIMTV[[`dcddddddb_YI3/0--002245588=AGJSVYZ\\Z^\\^[Z_VUQD,*+,/06<AIRUUQSZWW[^\\[[[\\VSN=2022456543443356<CCJQV[_ddddddddddddddddddddddddddba_]ZWRJ?<:21/020100//-0/0/028<@CEMSTTOOIKD.+,/1558=FLS^\\dbba`^T@22159?AHNMRRUZTUXPPF0..115567677:::;<=88878:::;;@=>?><<@<<B@KLMPTYZ_adddddd",
+   "dbWLGKB3+)+,09:>?=5+((,./000000//.-,---0/2<>CFHHFKJKMO;+**-,,,,.1133669AIKNIIPMNPSURUSPLF1,--004241322414000010/14;BCEQMLJMI>LORZ]]Q<,,03435521332369@HGNUZSVWSTSPJ8,,/27>GMTYLTLPNQUYZdddWUT:334565545655457;<=<<;;=CJPSWZadddddddddddddR:752-.,0-/0.13@HMRSSXYWTUVVTTROPOE1)(*.2;BOS[QOLOQROOUXZbdcbUQB633568:97799:==?CJJK\\]dddddddddddddddddddddddddddddddddddZPJA4-),-,-./13334355:?EICKONNNJGDDC1,++/128ALTXddXaddd`VC2-.4;ADKLRRSRTSQNKMD0.,..1043254545556779:<;@?=>@BBCGIDEJGIPMLRORXYdddddddd",
+   "dddWRN@:72104;:@A>2+)*)))),,,++,,-/2379<>=JMPLLKNTVWZXC/..0/145559779:?EOGC@=?@FFIHHIHGDC8,,))(++,----///12669<?AAGKNORIPLLEES]`ab`]>+)**--/127:<BCFHOJLKHKKMLKJKHFB;;<BDLU[_OED;@BCILQ^ddQQOGD@CCBCAADCDDA@@@ABABBDFKNOPRSZ^cddddddddddd\\DBA=1/+,+-,,*3<FJQPLTMIJHIJKHHGGC?:79:>AJMW]YFA<;8@AFDHO_ddbONG@?CCCFFHGFIKMMMPTQWZ`dddddddddddddddddddddddddddddddddddddTHD8545676:9>>==?=A>ACFGBDIDC@>>=AB<43/013?JQY_daO\\dd`SOH6439=ADEEEHGHIHEFFGA5/**(++,-,---.///043459=BGCEDODIGIKKJGHHHKMMNRU^ddddddd",
+   "dddc[V3/-*+,3>@EC?63332322343210..00.1//20AEIJLTY^a_a_G100302568:<;>>CFIIB=;::;==@>=>;;9:;.0.-.1223421110003/02145=HNRPDKD?6<O[`add_H64344122112257:=>:8::<>@>?=<;;90../5;NRQ=8813468<?RadKG@861/4024465689=EBCCCFEDEKINMPPUY_ddddddddddd_HC?<224676678:ESU[GGHE@???=?<<<:861,-,-0:KPTO8621.25779<N]dYHA=2011211135435788=<EFKYccdbb_acbdddddddddddddddddddddddddddTF@3.,+.--0.5???AADEIKOM9<3.)+),.343,+(*,*7?LW_`^Vddb[NIH6429;:55::;;<;=::99970..-02353543565437342368:787;;IJJHJMIHEHFHMMQW^ddddddd",
+   "dddb_Z5312489ACD@<676866566655556566786686HLQRTY\\^_`abJ:98;89;<==@?@AE@?CB:864200/-.100/5:775634352654635447988:<=FTVZOC=41,7OZ`ddddG7446435558:7:?A@;320.-//00232496666;ENTUECB2-+.,-3I\\bIB9::7694778:79;;?@@>A??DDAFINQU[adddddddddddddWHD?>66864336<@KUW]C>:5/...-01/0103644447BJT[RAC=2,)*,-,1>VcTE:9787997788<;:;=>?BAHLR`ddddddddddddddddddddddddddddddddddddZGB:85533455<=;<=>@@FGLS<:/+(*).0687333/12<EQ[`c][bd`XNHE===>81..-+,--,././028:655735565778;978:89;:;?A==?BBFCFDFIEFHIJNPSW]dddddddd",
+   "dddda]9688:;:<>:655;=??@<=@@>=><9>B??<<?:CNV[]X]_abccdMA??A>>BEE?DC@@E=<?;6553.-+,,,/1/.7<=;>@??@D>>>==<CB<?D>>D@=GSX]J=1++*7OWacdddL@A@A@ACB<=B;=DA><3.+(,*+.,/014:;=><=EIKO?A?5-,-++0GY^E<6;>=;?9;><><>CDFDDCFDCGIGIMTV^bddddddddddddddZMIDB;8:>;>@ADBJVV[D;3-*)),,,..-./69:=;;=DGMVM>A?3+,++-+0?RaP?69;>;:;5;77>;;8;>>>CHT[bddddddddddddddddddddddddddddddddddddUC<753749><;BA?@ACDCFHNTH=4..//05=><9:>:=@GIOX]`ZV_b\\SIDB;<=;6/)*()**++,.--/4:;8=:9;A><::9:>:;?><9?8:DC>;@DGHEHFIKIILMOTWZ]bdddddddd"
+  ]
+ },
+ {
+  "id": "test",
+  "text": "The test is on chapters six and seven. Chapter eight can wait.",
+  "file": "test.wav",
+  "duration": 4.032,
+  "words": [
+   {
+    "t": "The",
+    "s": 0,
+    "e": 0.13
+   },
+   {
+    "t": "test",
+    "s": 0.13,
+    "e": 0.57
+   },
+   {
+    "t": "is",
+    "s": 0.57,
+    "e": 0.7
+   },
+   {
+    "t": "on",
+    "s": 0.7,
+    "e": 0.83
+   },
+   {
+    "t": "chapters",
+    "s": 0.83,
+    "e": 1.33
+   },
+   {
+    "t": "six",
+    "s": 1.33,
+    "e": 1.64
+   },
+   {
+    "t": "and",
+    "s": 1.64,
+    "e": 1.75
+   },
+   {
+    "t": "seven.",
+    "s": 1.75,
+    "e": 2.19
+   },
+   {
+    "t": "Chapter",
+    "s": 2.68,
+    "e": 3.11
+   },
+   {
+    "t": "eight",
+    "s": 3.11,
+    "e": 3.34
+   },
+   {
+    "t": "can",
+    "s": 3.34,
+    "e": 3.52
+   },
+   {
+    "t": "wait.",
+    "s": 3.52,
+    "e": 4.03
+   }
+  ],
+  "lang": "en",
+  "envelope": [
+   "d`aYI113/033/08AJLC>ADGC?>EJGTOPRQSOWRQTLLBBNMQZSU[XdYQOACOA90-,+*-02.+*++,+,+***))+1>GORVTSROE0+,-,-,.---.4GHMPRVZOH<0,.-..----,-18EOSV[[`b_]\\UB..02223AKONBAJUTXVO>-++++***),2AITUY[P6,,-..///./00.+*******+++,/1/-,,,.4=MSY\\[^]`_^^a__^^`__^____a_^______`__```_```````_``a`YW]]TSL=1011347<B@8:DMMTRVUJDBDHLIKKD;9>>KID<7/100000113435;=IPOJLPSV[C<@>.((***)*+*+*)**++*+**++++*++,,,,./76?AHJSIFCQNUWX]a``___ddd",
+   "ddd]J630*))(+/5AGGBJPRSF4,**,.0011111110//18GOQVZ\\addYUQ>?S961--.06::4../22232322326?JPWZY]YXTL1-/211132112@OS[XR_aLJD10012112255;BHQUYX[^]ab`bXM-+-..07GQUNEOTXXZ_T?.-./..//07?KNX\\YWT:-../////158984242443653333436<<<@INY]bddcdddddddddddddddddddddddddddddddddddddddddddddZ\\]\\X\\VVD+),-/.//.,/9JPTNU_ZHM4./0012459A<SJB8:2/.-,++,-./22;EMUSLS\\dc[GJQG3,-/10122232323310101212224223133599AIOUYPKU[\\^]]__addddddd",
+   "ddddaNMC-((*5FELNPDGRNLJH@:53222222333447=EMNMOQZ`dddZUS=?S794127?KOK>336767879<=@@HTNX[[VYUPON>6676668765:LWY\\`TdcIPN644434547:@IRUURTUWW[[]][WL0-.//2?IRXHCNPQTVUTL756889::?LPVSUZYUSC/./000//4ELKF9554666:<@@?@FAAFIOU[^dddddddddddddddddddddddddddddddddddddddddddddddddddW\\Z[VXPPJ410/1222337GQSYRWb[EL;2//00003495HE<43//..,,+,-./55>ISXYR\\dddaBFKID;889;>=<;;<><;;422233231213235698<9CLUZ]KM[ZXUTVWZ_ddddddd",
+   "ddddd[TC9568>JV[ZXAIMKIFA<941/-,,,--./239CHJKIKOU[dddXUXPT[FA@=?EJORPF50...025=FFHNU]ITUUTTRNOL?732.-,-,-07HSVZ]FV[EMRD@?@?@?@AGNWTRRPQSRUTVVXWUT?8669?OaabA>CJLPQRPRB@@CDEHKMSRRSRTSPSG200///./7HQOG;668;<<AELMNLVMORTXW`[cddddddddddddcdbdddddddddddddddddddddddddddddddddddSXUUUROPN70-**)((++4EOQVEHSU@LE977778;;>B;MLF:;74679<>ACDEGIT\\ddXR_ddd^HKMLJC@?@FGE<:>ADB@?81/234334579>CEGJOLOXadddHPUVRRRSSV\\^dddddd",
+   "ddddd`VB3.//8N[][a=A?ABB<986621/-.//137:?CFCBCDGIOZddQGGGI^F;76?BIIKHE61000/04:EIOTV[<9698868?B<952.+,-,.3:NW\\__HX^=6:864634569<<9;BFGIJIKLLKLJHF322006IW_]<89<@CECAHA???BCIMOMLJJIJIFFD540/0/049GNJF:533556:?JKJLTPJHLJLSS`ddddddd`\\\\XWZY[Y[[^^^^`addddddddddddddddddddddddddC?;;998=D63/*)(((-08LTYZEKSS56743210/302>:PHB24./234425443:<HWadPHVdddb<>B@@<=88FFF?AIJMNNPJ=2220.0,..1/547@FCIS]cddDFB?B@HFNOTZ^ddddd",
+   "dddddd]B0.--7LU]^`3(*4;863337642201266:<<AA5313435IX\\A/3?CZA865>;2332599778785;HJNRQU6/+,,,,1;A:::83223259AS]bccMdd?27@@@A?@AA@;70,.,,0224564510;531018HY_`JB7478637CEHJKKJLOO?78667549A77432335<GJGD91101337@LGKIPNGDFIMPV_ddddddddba`^^``abadddddddddddddddddddddddddddddddd=5/-++-6@5540.///56?R]a_JZb^5/5>@@CFBAC@F@TEB34)+..//-/..-47FS_cGCTdddV43;;78=:;FGLJLNLONOPF?<74400---.-114;@>DOVaad;,+/6=AIMPVZ_ddddd",
+   "dddddd\\E7314?RZcbd6+1<CA>:87667689888:9:=CA3-++.-1KY]I8>OV_OBA<?5,((+2@?@A@AC@GNLLPS\\B510235;GK@7:9<9:<<>@IZcdddUddP@GNIIGGJILMMD94/,*+++..-,,-/@>=<:=AM]d`C90,++,,2@DACFJLLLG1()(*,+-8F;:;;;<==HPMGLH?>;?==DIQMPOVTQMOTZ^bdddddddddddddddddddddddddddddddddddddddddddddddddddS=50/04?H85866997;=GXacdQ]dcD:HFC@AB>=ABMK^SKCA77:798;9765;?L]ddXR^dddZ=<@C=569?KMMKHHFIJMPKDA@@A<=<=??=A>AEGHMS^dcdD44<BHMRWY^bdddddd"
+  ]
+ },
+ {
+  "id": "examen",
+  "text": "El examen es el martes, no el jueves, y entran tres temas.",
+  "lang": "es",
+  "file": "examen.wav",
+  "duration": 3.307,
+  "words": [
+   {
+    "t": "El",
+    "s": 0.01,
+    "e": 0.17
+   },
+   {
+    "t": "examen",
+    "s": 0.17,
+    "e": 0.62
+   },
+   {
+    "t": "es",
+    "s": 0.62,
+    "e": 0.66
+   },
+   {
+    "t": "el",
+    "s": 0.66,
+    "e": 0.81
+   },
+   {
+    "t": "martes,",
+    "s": 0.81,
+    "e": 1.34
+   },
+   {
+    "t": "no",
+    "s": 1.34,
+    "e": 1.44
+   },
+   {
+    "t": "el",
+    "s": 1.44,
+    "e": 1.71
+   },
+   {
+    "t": "jueves,",
+    "s": 1.71,
+    "e": 2.13
+   },
+   {
+    "t": "y",
+    "s": 2.13,
+    "e": 2.17
+   },
+   {
+    "t": "entran",
+    "s": 2.17,
+    "e": 2.59
+   },
+   {
+    "t": "tres",
+    "s": 2.59,
+    "e": 2.85
+   },
+   {
+    "t": "temas.",
+    "s": 2.85,
+    "e": 3.18
+   }
+  ],
+  "envelope": [
+   "]WU4---../000/1:CNHECMOKNNNH=99;9:::644666577750/-,,-...-,*+/:DFKKGF1,--.-+***+*)(((()()+,-..-../22205=FPPLSRRE:10010102356789=EILMNPKORMLQTTOQNOTQNL>=0,+*))))+,----,,---3?DGOMMQPC2011100000///1100/0/00/./-.04<BIKKKMFHB<1/.,,,,,,,,,,+*++-/5<?<-131/.--,++*+*+-5<FJD8..20.--,,+)*1:BGKMJJZSPYMNH4,+,,--//0/000113549698347;HEJRLRXXX[bd",
+   "c^T9)*+,-,+++-4?JNPIQTY]Y]XM6+-035430,)))((+--.-)**+,---,,+.8HJQUSOI2-./11+,)+-110./-/-.021110//04432;HV[]ddd\\H8.//0/0/0000025=HMUTV`]\\a^^___Y``ZaXUS?<4200-+,,--.0.-,+.29?IQRZVWWUG/++-../0/0//37931/..0./.-.29?GLQYVTNCD:65442/,)*-.1010.//3;BGE@2;75332426111248@IQPF=16<631/20358AJRVV\\^dddddd^I8/24243120/01135;;;?=:;?=@HPUZ^[Ydddddd",
+   "ddd4+/677.*,,3=NVVOHQTV]XYTN?.,++.0/09:87550//03477630///018HQUZ\\URJ82/,.45657;@<=::99:61421100/1:E<=BRZddddddL<1011122343247?LQVZZZ\\_]^_]_]a^^dcddd^NMB?;96321/../.1327=DJTRTONLIPK3,+.-*)()))-=AD;41,,,+,./49BLTX]`]YVJIJF??>=94110-1337688>FMOHD7?=30//45;;;:>@FRVdYJA5>A>631228>FKR\\_^dddddddd`P?2151134=BC@@D@==?@B@AEIISWV`^a_`dddddd",
+   "dd^@CFGGE@:;AJS_ddKGIOVTUTRPH6-*(**+/99:;=;5356;AGFH?:88:<?KQRUZXTOQI?<;;FIHIIJQOMFGBAC9.-,,--+-2@FCFP`dddddddUJCBBBDBBCDFGLOSVYYY[[\\ZZ\\]\\\\\\`ddddddddd`WSRTK?=:7467;=ACHNEBGEJNQMQQOA5122222457<DKKHBBA?DBBBDISWZ]aa``bdddcaYWXVWQQIGB@>=EONQWZ\\ZJKFIJ;33276<CIJNV\\cddaLKCEMHA>=>?GKTWWZ_adddddddddRLEA??@DAFLKGGIH;8=;><?BGJMSV^^bb^dddddd",
+   "ddd9:???:6--02FSWU;:8>EFIIGHD6-*(**+1<<;=?;53249EFGI932236<DHKONMIFGD@666<DA@BEQQOFHFFGD52//0/+.0>FEJQcdddddddKI9<89;;<<=>BFHIKNMQOOQPPRRRRUX``dddddddd]WTSM=?=;79:76<;?CCEQRW^_[^[^ZOH?53410047CKLG<96578;7;AEPNSSRRMLLWWRTTQJHGA<6867:<@GILU_^[GHFHH923156:AGHLWbddd_HIB?N@55356>AGIEMQU[_dddddddLH98:89;>FKMJJJMEABAH@AEIKMPUVW[VYdddddd",
+   "ddd0/01-.+*(-0BNTT>:1//22155:86112239A>>>>=62./5@EBA3-/.158?6547422:A;9335464@GTONGGCGEA330000047AHFCJV_baaca`IE:9;::889=>@CE><666555775767=CQ\\^^`aa``_ZWQOMA;999660274;>CLQPUUWZ]]]UI>942/0/15:EPQK=85454769>B=::9:859DQTGIE>9:953-21346@EJQU[YUA@>=>:46599>FHJSV[]^`Y?E=<G>67464??B8257<AHQ]^bab^FE98657:<HLNMKLOIAHGHFJINQTMD@@>7Hdddddd",
+   "ddd<BABBD=9:;AN^a`F;/+)))((-4?@BDEIKOVVVTTMGE@?HPROQFBB>@CB?0,**(*,8ABADFHKNQV[]YZYXXXWOIGGGHGGILRYRKGT`ccddcbHFA?DABEFEFFHIH?:20..0/111246?HV_bacccbb``][YVKIHJGEHLORTXYSTYTUXZZ^_`YQLID@>><AGMT]]YOIEFBAFEBEB73//0./6DS[QPLJHFEC?;<=;;@KRVZ\\^^WA@GISPMKJGFLUVV[]_aaaY>BEJXUPMKJGJLE80./139BV[`cc]EHFFCCHJLW]^^]\\\\ZVUWXZZXZZ[P?;<82Gdddddd"
+  ]
+ },
+ {
+  "id": "devoir",
+  "text": "Rendez le devoir mardi, pas jeudi, avec vos deux sources.",
+  "lang": "fr",
+  "file": "devoir.wav",
+  "duration": 3.295,
+  "words": [
+   {
+    "t": "Rendez",
+    "s": 0.02,
+    "e": 0.32
+   },
+   {
+    "t": "le",
+    "s": 0.32,
+    "e": 0.59
+   },
+   {
+    "t": "devoir",
+    "s": 0.59,
+    "e": 1.07
+   },
+   {
+    "t": "mardi,",
+    "s": 1.07,
+    "e": 1.42
+   },
+   {
+    "t": "pas",
+    "s": 1.42,
+    "e": 1.6
+   },
+   {
+    "t": "jeudi,",
+    "s": 1.6,
+    "e": 2.05
+   },
+   {
+    "t": "avec",
+    "s": 2.05,
+    "e": 2.49
+   },
+   {
+    "t": "vos",
+    "s": 2.49,
+    "e": 2.61
+   },
+   {
+    "t": "deux",
+    "s": 2.61,
+    "e": 2.74
+   },
+   {
+    "t": "sources.",
+    "s": 2.74,
+    "e": 3.15
+   }
+  ],
+  "envelope": [
+   "[XUO8/,+*),../.-./1121110.,**--.256?BEELHHC>8855420/-,+(),,.200223411/-.0022234222221100110/-,+++,.../..-/0//----....00--,-,,,-,--0:A>EFJMMSRSQOE1021223231000/16871010///./-++,/0046321338;AJHHKUSQUSWPXVPYVVYVS820/.-,,,,...-.-,,--/,,./00...,,+++**)+,/2/.---...--,09C=EDGGJJJJL:0.././..../9=@?@EFHIITKQQOMPRSRPPR;669<@DGGNSTVTQQQ_^d",
+   "ddd\\:5310/36553.-++**+*****)+31265.*)(((())+*+++,,+,,-1/1657:2.,++,+-/026576420..//0/0015410.-,+,,0000001475210447789;;65443455577<EKGPQUYY__ac]O5////..---.0558=@<2.-**+++,-013697;:6200/.///06CDEHJSX[Z^adddddZD741/./34320,++-2255987:9;9420-,,,,-1177;<72/.--./045;@GHKMPSRYTTO;21233325367AIGKKQ[X[YZ]]d`dd^dbY`VA<=?@EOQTW[]bddddddd",
+   "dddc866468@ACA>;830//01344578BFLOD967665566<?A?4,*))+.6A@EIKL=3,)()+04;?CJKJB91+*+++,/15;=99?<;9831001257>EC<63:?HJIJOLCA?>==>>>@CJQ\\[dcddddddddV:.+,-,-./159>MMRQRF:41///036;@EKLNLOJC@@ACFGGFGLV^^]abdddddddddY=42//.2BHI?4,)*/;?AAHIKSOTMF;4/-,-.1;>FHJH@81/...039DJIHSU\\[]\\XONLJ:667876857;AKKNPPRTQSX[^a_aa__YWUSB@?DGO^]bddddddddddd",
+   "dddb86544599<>;62,)+++,+,/4ACMTVTFE>><><;<;?GGB?=<<=?@DMTTWWTAC>;:;:<=AGIKJID>4.,,)((+-2;;54BBA@?4+**+-04<>@=98?PUXXRRVRONNNOPQSTU]ddddddddddddd^=/++,-/47;>DLMRQPNLFCA@ABBDFJRUYZYJQQMKKJKLMPSWadddddddddddddddN4/.-.06BJKE?::=BEMSXNOORQOKF?9647:;?FRVXYJJHCAAAAACGLPPSQRSTTUNMICFE?:9;:898<=EFBJFEJIGLPTTTTVVUTTPPNIHDJLQ\\bdddddddddddd",
+   "ddd_<96889??BA?B@=:97876532<DQWZJ95.,++,./.46960/32445;MUWY[W50/-,1236;;;=<??@E?21-+..08:=?CD?>:94+))(,-0:798:5;LWZ^HE@>BBDBBDFDIHO_cdddddddddddT=0)+*+,0455::54413145324546:AQWZ\\ZCB<=<?@@DFILRW[_bacddddddddddM1,11213=E?84/,+.7<NR?H>AA?>>>@B>;:7;DUZ]`A96433439<:<==@A@A@B@=;96:CHKJLMLLLOPONNLFEB>;?@BDCCDDFBBB@@A@9?FOL[^bdcdddddddd",
+   "dddd=:779>=<;;;@??<<9>=;<9=IOVY]R;81-*,-./174864577999<PX[\\`W774349;;?=;<=<??DGB;9675646=?=DPQOLKA8444533;8:89:ETZ]^IB;9;>=;;<==CDO_aabccdddddddTC63422122541/+)*(),367479869?QY\\^YA9666::;<>ABKQVY^^_c_cbddcdddT5353458CEA<71.-08=OTDH>?@?>=@EC@?@<=GX[\\a99=987:;>=730/11222232337:CILKNLLMJMNLIHECEB>9466789<>>99==?IKEKQWV`baccdddddddd",
+   "ddddMFB?@BC?>?AEGFEEEFECBACRW_bd[=@><=?;==<DGJKG@?BBADG]dddda?B><>?@CD@:<;:>AGIFCCDBAACDIIJO\\^\\\\\\PGBB>?ACHEEFBAF]bccI=:<CHGHJIKJPU`ddddddddddddd^QB@>=>><>@C=8542325<ACBCCCDHLbbcdZ>79<ACEHIJOQX\\adddddddddddddddLDC@?=DLKFEFC@>?EO]`OO?D@<=>BEC@?@?BPbcddK>EBBBBBBD<60*()))*+,-.4<BKKLOOONPMOQOMLIJIGB:400/./011//36?KSPV\\cdddddddddddddd"
+  ]
+ },
+ {
+  "id": "prova",
+  "text": "A prova é na terça, não na quinta, e cai o capítulo seis.",
+  "lang": "pt",
+  "file": "prova.wav",
+  "duration": 3.413,
+  "words": [
+   {
+    "t": "A",
+    "s": 0.01,
+    "e": 0.13
+   },
+   {
+    "t": "prova",
+    "s": 0.13,
+    "e": 0.35
+   },
+   {
+    "t": "é",
+    "s": 0.35,
+    "e": 0.82
+   },
+   {
+    "t": "na",
+    "s": 0.82,
+    "e": 0.92
+   },
+   {
+    "t": "terça,",
+    "s": 0.92,
+    "e": 1.18
+   },
+   {
+    "t": "não",
+    "s": 1.18,
+    "e": 1.54
+   },
+   {
+    "t": "na",
+    "s": 1.54,
+    "e": 1.73
+   },
+   {
+    "t": "quinta,",
+    "s": 1.73,
+    "e": 2.11
+   },
+   {
+    "t": "e",
+    "s": 2.11,
+    "e": 2.33
+   },
+   {
+    "t": "cai",
+    "s": 2.33,
+    "e": 2.52
+   },
+   {
+    "t": "o",
+    "s": 2.52,
+    "e": 2.67
+   },
+   {
+    "t": "capítulo",
+    "s": 2.67,
+    "e": 3.15
+   },
+   {
+    "t": "seis.",
+    "s": 3.15,
+    "e": 3.32
+   }
+  ],
+  "envelope": [
+   "\\VU3/0,,-5HLMLPME;20/121344466674334425665420.+)))**+++**+/5DLLOOLD;.+,.-.--,++,-/2=BAHRILLLNB0--.-///00366;?5:/-+*(((()**+++,-/00//0///10.,,+.6=GLNPMKJOPC/**)))(())))*+/5?JQMGB>4000113447=AJNKPLG>0.+++/6?KQQMHB@@-))+,//0000//0//////03:HJKDH6**)+-17>IJQLN=2++++++-2;FJM>@2--....--.-,+*+/9DJGKPMOPMD.**+-.//011456545249@IGNRKMNLMMRPGQKPOVUW\\dd",
+   "d`S40.,.1:JWUZ^[M=-+-.,,-./000/..21320.--//.--)***+,././02<BLVUZa[M@+)(**)*+,-.38=FJNUT[]]_[VH2//23546687:9AA68632//.,,*,+,,,,,,,,*(*)*+-..,+,5DFRVXZ^QNQTI0--++++++++*+.5BFMUXRIE3../002346;BIRQZIE40/--08AKP[ZYMGID1,,./121110.,*((())*0;CMRSKF8-,/12>CJRZ^_ZI2.,-,.19@DRTMHH60-0//.1//,..16@INVSU_\\Y[TF2/0/013215806?66;9AELTVUZ[`c`_Z]a`a\\`_dddddd",
+   "dda810/3>JS\\cdddYD4.38.,,)())((*4?BGH@3.--../225664213237;HQ]dddddRI2///0011049>JKMSVb[_c_^\\VN<2/176337:8><APKGBB?;<;982323433222377678444557;FQWbddddSUSWRB:8755676678:<BMW]ad^QI:463344339:<CNWd[ME?8:>BLV_dddaTDHE?7332220///-00/000028EP_^SLFB7321:EQZdddddWG97788>LSZddULRH:8=;<<=<;89:@HNUY\\`\\^_[ZXO>344155779A9@BABCGTW]\\b]\\ab`a_`]bd_cbddddddd",
+   "ddd0*,,5?LU]bddd_O:5582,,-+)((*,2<ION?7314435:AGFB941203;DLXddddddSKJEEFGFFDDEJLMMNQSZY[\\[ZZYUGB?>==;<?DBHPXb`\\YVTURQRP?=999878555:@BC?922239BMS^dddddOTW`]VQNOJJJJKKKNRV\\YcdddcOQNB?><==<=EHIYdddddb[USSW]dddddaMIJLH@53-/.-137>EHKJGFC>CMbddO>DH@947AKXcdddddTQWUVSUW_ddddVORPGEGJGIJJFEFHLTUVYX\\Z[[YYYWQDDDJLONQTUVZ`]b`adb^^`]^]\\]_^]]_a`ccbaddddd",
+   "dd_-)),:GSX_bddd\\H90.2-(),01/.04:EKKJC9/++,+*-:=:71,)*)-5@QZadddddE@5/,/+)--*/65589<DGJMMMMJLJ@:76599:9;<BKV^][UPPKMKHE65666:@BB@=???;82+-++06BI[adddZAIIJJF?>;?C?BEFHLPWYXbddd[CDG:59668:<9DKNY_cYYGLA?;CL^ddddT78:<>61/)*),+-0.00124:>DS^ddbG7;;:317BS_cdddddF>97:79@W`bdcKCEIHINNQSQNLKKLJOIIILJLMLLLIJC34935<898>:;B>GBEACAGHHLLMMMPLPQQRSTSVddddd",
+   "ddd/.)-9NY\\]\\\\]]T@ECFJ<74/..--,09FHEA?:2--.,(,8=;:.*+,.0:EOY[]]]]\\C87-++)(,-.3951.,+-./010/0/5=96939799C??KVXXWSQPKKJG@01+-.487@;?==BAA5./-.38>IX[Z\\[L/6536613.366<?CEKMRSVZ\\\\\\S=9B997::989>FIPVWZSO@A4209BSZ\\[\\P767;9630/-+-),-+,/2458>DLV[\\YB<>@856:DWZ\\]]_]\\C@62636@PX[ZV937@C<@EHMJE@?CEB41.,--...-*/3=465469686;79?;B@B>52323243210123556<?Pcdddd",
+   "ddd=GBEL[bcccccaZGNLNOD@@=?BBEFHKJH=@AHHBBCC?BPOLQGCBBFEGLS_`cccc`F:@<;?@@EGJIKHD>82.,+)*))*.4CEHHDHLKILPW\\^__^^]\\[XXWQBA>BCGLNMPOOPSQTJDCDGGHKR_aacbX=?<<@BDDABHHGHKQSX[\\^abbaU;9FFEFIGJLMLPW\\_ab]XSIA@BJO]abcaZB@ACEDDCGGGF@=;==>DGHJLRW]ab_NFFKGEINW`ccbddcbNLNIH@@GT_`a^C9=LRTY]]^_]ZXVRL<6/-)*)())).6CDEFGEIJMJJOPPSTUPC72001-.-.-//1148:BIZddddd"
+  ]
+ }
+]

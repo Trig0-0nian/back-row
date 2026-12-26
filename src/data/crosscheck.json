@@ -1,0 +1,336 @@
+{
+ "tool": "pyroomacoustics 0.11.1",
+ "scattering": 0.2,
+ "summary": {
+  "n": 36,
+  "meanAbsolute": 0.033,
+  "bias": -0.031,
+  "largest": 0.069
+ },
+ "rows": [
+  {
+   "room": "room-12",
+   "treated": false,
+   "distance": 1.43,
+   "sti": 0.553,
+   "reference": 0.622,
+   "ring": 1.53,
+   "ringReference": 1.39
+  },
+  {
+   "room": "room-12",
+   "treated": false,
+   "distance": 4.44,
+   "sti": 0.501,
+   "reference": 0.557,
+   "ring": 1.53,
+   "ringReference": 1.39
+  },
+  {
+   "room": "room-12",
+   "treated": false,
+   "distance": 6.22,
+   "sti": 0.506,
+   "reference": 0.563,
+   "ring": 1.53,
+   "ringReference": 1.39
+  },
+  {
+   "room": "room-12",
+   "treated": false,
+   "distance": 8.78,
+   "sti": 0.51,
+   "reference": 0.561,
+   "ring": 1.53,
+   "ringReference": 1.39
+  },
+  {
+   "room": "room-12",
+   "treated": true,
+   "distance": 1.43,
+   "sti": 0.678,
+   "reference": 0.721,
+   "ring": 0.78,
+   "ringReference": 0.93
+  },
+  {
+   "room": "room-12",
+   "treated": true,
+   "distance": 4.44,
+   "sti": 0.636,
+   "reference": 0.645,
+   "ring": 0.78,
+   "ringReference": 0.93
+  },
+  {
+   "room": "room-12",
+   "treated": true,
+   "distance": 6.22,
+   "sti": 0.639,
+   "reference": 0.641,
+   "ring": 0.78,
+   "ringReference": 0.93
+  },
+  {
+   "room": "room-12",
+   "treated": true,
+   "distance": 8.78,
+   "sti": 0.647,
+   "reference": 0.663,
+   "ring": 0.78,
+   "ringReference": 0.93
+  },
+  {
+   "room": "hall",
+   "treated": false,
+   "distance": 1.74,
+   "sti": 0.531,
+   "reference": 0.578,
+   "ring": 2.18,
+   "ringReference": 1.93
+  },
+  {
+   "room": "hall",
+   "treated": false,
+   "distance": 4.72,
+   "sti": 0.453,
+   "reference": 0.489,
+   "ring": 2.18,
+   "ringReference": 1.93
+  },
+  {
+   "room": "hall",
+   "treated": false,
+   "distance": 8.13,
+   "sti": 0.461,
+   "reference": 0.498,
+   "ring": 2.18,
+   "ringReference": 1.93
+  },
+  {
+   "room": "hall",
+   "treated": false,
+   "distance": 10.88,
+   "sti": 0.467,
+   "reference": 0.501,
+   "ring": 2.18,
+   "ringReference": 1.93
+  },
+  {
+   "room": "hall",
+   "treated": true,
+   "distance": 1.74,
+   "sti": 0.625,
+   "reference": 0.661,
+   "ring": 1.31,
+   "ringReference": 1.37
+  },
+  {
+   "room": "hall",
+   "treated": true,
+   "distance": 4.72,
+   "sti": 0.549,
+   "reference": 0.565,
+   "ring": 1.31,
+   "ringReference": 1.37
+  },
+  {
+   "room": "hall",
+   "treated": true,
+   "distance": 8.13,
+   "sti": 0.556,
+   "reference": 0.561,
+   "ring": 1.31,
+   "ringReference": 1.37
+  },
+  {
+   "room": "hall",
+   "treated": true,
+   "distance": 10.88,
+   "sti": 0.563,
+   "reference": 0.573,
+   "ring": 1.31,
+   "ringReference": 1.37
+  },
+  {
+   "room": "cabin",
+   "treated": false,
+   "distance": 1.39,
+   "sti": 0.623,
+   "reference": 0.685,
+   "ring": 0.94,
+   "ringReference": 0.99
+  },
+  {
+   "room": "cabin",
+   "treated": false,
+   "distance": 3.48,
+   "sti": 0.592,
+   "reference": 0.631,
+   "ring": 0.94,
+   "ringReference": 0.99
+  },
+  {
+   "room": "cabin",
+   "treated": false,
+   "distance": 5.58,
+   "sti": 0.597,
+   "reference": 0.637,
+   "ring": 0.94,
+   "ringReference": 0.99
+  },
+  {
+   "room": "cabin",
+   "treated": false,
+   "distance": 7.13,
+   "sti": 0.601,
+   "reference": 0.657,
+   "ring": 0.94,
+   "ringReference": 0.99
+  },
+  {
+   "room": "cabin",
+   "treated": true,
+   "distance": 1.39,
+   "sti": 0.732,
+   "reference": 0.776,
+   "ring": 0.54,
+   "ringReference": 0.69
+  },
+  {
+   "room": "cabin",
+   "treated": true,
+   "distance": 3.48,
+   "sti": 0.709,
+   "reference": 0.717,
+   "ring": 0.54,
+   "ringReference": 0.69
+  },
+  {
+   "room": "cabin",
+   "treated": true,
+   "distance": 5.58,
+   "sti": 0.718,
+   "reference": 0.714,
+   "ring": 0.54,
+   "ringReference": 0.69
+  },
+  {
+   "room": "cabin",
+   "treated": true,
+   "distance": 7.13,
+   "sti": 0.723,
+   "reference": 0.71,
+   "ring": 0.54,
+   "ringReference": 0.69
+  },
+  {
+   "room": "lab",
+   "treated": false,
+   "distance": 1.71,
+   "sti": 0.518,
+   "reference": 0.577,
+   "ring": 2.13,
+   "ringReference": 1.75
+  },
+  {
+   "room": "lab",
+   "treated": false,
+   "distance": 5.01,
+   "sti": 0.444,
+   "reference": 0.501,
+   "ring": 2.13,
+   "ringReference": 1.75
+  },
+  {
+   "room": "lab",
+   "treated": false,
+   "distance": 8.82,
+   "sti": 0.455,
+   "reference": 0.509,
+   "ring": 2.13,
+   "ringReference": 1.75
+  },
+  {
+   "room": "lab",
+   "treated": false,
+   "distance": 11.62,
+   "sti": 0.46,
+   "reference": 0.529,
+   "ring": 2.13,
+   "ringReference": 1.75
+  },
+  {
+   "room": "lab",
+   "treated": true,
+   "distance": 1.71,
+   "sti": 0.657,
+   "reference": 0.692,
+   "ring": 0.97,
+   "ringReference": 1.16
+  },
+  {
+   "room": "lab",
+   "treated": true,
+   "distance": 5.01,
+   "sti": 0.592,
+   "reference": 0.615,
+   "ring": 0.97,
+   "ringReference": 1.16
+  },
+  {
+   "room": "lab",
+   "treated": true,
+   "distance": 8.82,
+   "sti": 0.606,
+   "reference": 0.61,
+   "ring": 0.97,
+   "ringReference": 1.16
+  },
+  {
+   "room": "lab",
+   "treated": true,
+   "distance": 11.62,
+   "sti": 0.615,
+   "reference": 0.628,
+   "ring": 0.97,
+   "ringReference": 1.16
+  },
+  {
+   "room": "seminar",
+   "treated": false,
+   "distance": 1.82,
+   "sti": 0.737,
+   "reference": 0.788,
+   "ring": 0.61,
+   "ringReference": 0.84
+  },
+  {
+   "room": "seminar",
+   "treated": false,
+   "distance": 6.51,
+   "sti": 0.707,
+   "reference": 0.689,
+   "ring": 0.61,
+   "ringReference": 0.84
+  },
+  {
+   "room": "seminar",
+   "treated": false,
+   "distance": 7.86,
+   "sti": 0.71,
+   "reference": 0.71,
+   "ring": 0.61,
+   "ringReference": 0.84
+  },
+  {
+   "room": "seminar",
+   "treated": false,
+   "distance": 4.78,
+   "sti": 0.697,
+   "reference": 0.726,
+   "ring": 0.61,
+   "ringReference": 0.84
+  }
+ ]
+}
